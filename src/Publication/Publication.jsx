@@ -71,7 +71,10 @@ export default class Publication extends Component {
 
   showPubLink(link) {
     if(!link) return null;
-    const linkType = link.type == "IEEE" ? "IEEE Xplore" : "ACM" ? "ACM Library" : "Paper";
+    const linkType = link.type === "IEEE" ? "IEEE Xplore" :
+                     link.type === "ACM" ? "ACM Library" :
+                     link.type === "ACL" ? "ACL Anthology" :
+                     "Paper";
     const linkTypeShow = linkType + " ]";
     return <div className="paper-link" onClick={Utils.clickCallBack(link.link)}>
       <span>{"[ "}</span>

@@ -8,6 +8,10 @@
       "site": "https://dwe.ng/",
       "name": "Di Weng"
     },
+    "gbtu": {
+      "site": "https://www.tuguobin.site/",
+      "name": "Guobin Tu"
+    },
     "hmqu": {
       "site": "http://huamin.org/",
       "name": "Huamin Qu"
@@ -21,7 +25,7 @@
       "name": "Jiajun Zhu"
     },
     "qmshi": {
-      "site": "https://scholar.google.com/citations?user=6gONLJ4AAAAJ&hl=en",
+      "site": "https://khancold.github.io/",
       "name": "Qiming Shi"
     },
     "rchen": {
@@ -48,9 +52,17 @@
       "site": "https://yunfzhou.github.io/",
       "name": "Yunfan Zhou"
     },
+    "ytliu": {
+      "site": "https://sunskylau.github.io/",
+      "name": "Yangtian Liu"
+    },
     "ywhuang": {
       "site": "https://yhuang.top/",
       "name": "Yanwei Huang"
+    },
+    "zlkang": {
+      "site": "https://scholar.google.com/citations?user=XCleBBIAAAAJ",
+      "name": "Zhaolu Kang"
     },
     "zsluo": {
       "site": "https://maple-possum-c4d.notion.site/Zhongsu-LUO-9a76b04931a848179b6f8488033b3a2a",
