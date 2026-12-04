@@ -1,6 +1,19 @@
 {
   "papers": [
     {
+      "documentTitle": "Quorra: Authoring Interaction Skills for GUI Agents in Visual Analytics Systems",
+      "authorID": [
+        "yfzhou",
+        "xwcai",
+        "dweng",
+        "ycwu"
+      ],
+      "publicationTitle": "In Submission",
+      "year": 2026,
+      "teaserName": "Quorra.png",
+      "codeLink": "https://quorra-project.github.io/"
+    },
+    {
       "documentTitle": "BIRD-History: A Benchmark for History-Driven Text-to-SQL with Fine-Grained Knowledge Annotations",
       "authorID": [
         "yfzhou",
@@ -12,6 +25,10 @@
       "publicationTitle": "Proceedings of the Conference on Empirical Methods in Natural Language Processing",
       "year": 2026,
       "teaserName": "BIRD-History.jpg",
+      "pubLink": {
+        "type": "ACL",
+        "link": "https://aclanthology.org/2026.findings-emnlp.593/"
+      },
       "preprintLink": "https://arxiv.org/abs/2608.29345",
       "codeLink": "https://github.com/zjuidg/BIRD-History"
     },
@@ -66,7 +83,7 @@
       "documentTitle": "SPADER: Step-wise Peer Advantage with Diversity-Aware Exploration Rewards for Multi-Answer Question",
       "authorID": [
         "qmshi",
-        "Zhaolu Kang",
+        "zlkang",
         "yfzhou",
         "dweng",
         "ycwu"
@@ -74,15 +91,19 @@
       "publicationTitle": "Proceedings of the Conference on Empirical Methods in Natural Language Processing",
       "year": 2026,
       "teaserName": "SPADER.png",
+      "pubLink": {
+        "type": "ACL",
+        "link": "https://aclanthology.org/2026.emnlp-main.894"
+      },
       "preprintLink": "https://arxiv.org/abs/2606.00593",
       "codeLink": "https://github.com/KhanCold/spader"
     },
     {
       "documentTitle": "ChronoMantic: A Natural Language Interface for Interactive Time Series Pattern Query",
       "authorID": [
-        "Yangtian Liu",
+        "ytliu",
         "shliu",
-        "Guobin Tu",
+        "gbtu",
         "yfzhou",
         "xwcai",
         "dweng",
@@ -94,7 +115,8 @@
       "pubLink": {
         "type": "ACM",
         "link": "https://doi.org/10.1145/3830398.3830491"
-      }
+      },
+      "codeLink": "https://github.com/SunskyLau/ChronoMantic"
     },
     {
       "documentTitle": "Xavier: Toward Better Coding Assistance in Authoring Tabular Data Wrangling Scripts",
