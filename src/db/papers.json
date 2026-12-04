@@ -1,6 +1,19 @@
 {
   "papers": [
     {
+      "documentTitle": "Quorra: Authoring Interaction Skills for GUI Agents in Visual Analytics Systems",
+      "authorID": [
+        "yfzhou",
+        "xwcai",
+        "dweng",
+        "ycwu"
+      ],
+      "publicationTitle": "In Submission",
+      "year": 2026,
+      "teaserName": "Quorra.png",
+      "codeLink": "https://quorra-project.github.io/"
+    },
+    {
       "documentTitle": "BIRD-History: A Benchmark for History-Driven Text-to-SQL with Fine-Grained Knowledge Annotations",
       "authorID": [
         "yfzhou",
