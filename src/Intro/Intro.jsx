@@ -19,6 +19,7 @@ export default class Intro extends Component {
     this.ywhuang = peopleJson.people.ywhuang;
     this.shliu = peopleJson.people.shliu;
     this.htli = peopleJson.people.htli;
+    this.qmshi = peopleJson.people.qmshi;
 
     this.zju = institutesJson.institutes.zju;
     this.ckc = institutesJson.institutes.ckc;
@@ -80,9 +81,31 @@ export default class Intro extends Component {
     );
   }
 
+  introV20261204() {
+    return (
+      <div className="intro-text-wrapper">
+        <p>
+        Welcome to visit my site!
+
+        I'm currently a third-year Ph.D. student in Interactive Data Group (<a href={this.zjuidg.site}>{this.zjuidg.name}</a>), Zhejiang University (<a href={this.zju.site}>{this.zju.name}</a>), under the joint supervision of Prof. <a href={this.ycwu.site}>{this.ycwu.name}</a> and Prof. <a href={this.dweng.site}>{this.dweng.name}</a>.
+
+        Before that, I received my bachelor's degree in Computer Science and Technology in 2024.        
+        </p>
+        <p>
+        Previously, I was a visiting student at <a href={this.vislab.site}>{this.vislab.name}</a>, Hong Kong University of Science and Technology (<a href={this.hkust.site}>{this.hkust.name}</a>), supervised by Prof. <a href={this.hmqu.site}>{this.hmqu.name}</a>, where I collaborated with Dr. <a href={this.htli.site}>{this.htli.name}</a> on my early research.
+
+        I also have worked closely with <a href={this.xwcai.site}>{this.xwcai.name}</a>, <a href={this.qmshi.site}>{this.qmshi.name}</a>, <a href={this.ywhuang.site}>{this.ywhuang.name}</a> and other exceptional colleagues in ZJUIDG.
+        </p>
+        <p>
+        My research focuses on <span className="research-focus">context-aware AI assistance for data analysis workflows</span>. I study how AI systems can effectively leverage diverse contexts (e.g., runtime data, domain knowledge, business conventions, and historical analytical artifacts) to help data analysts query, transform, and analyze data more effectively. My work explores this topic from two complementary directions: <span className="research-focus">NLP-oriented approaches</span> for context-aware data querying and code generation, and <span className="research-focus">human-centered AI approaches</span> that make AI-assisted workflows more interactive, interpretable, and amenable to human review and guidance.
+        </p>
+      </div>
+    );
+  }
+
   render() {
     return <div className="intro-wrapper">
-      {this.introV20250402()}
+      {this.introV20261204()}
     </div>
   }
 }
